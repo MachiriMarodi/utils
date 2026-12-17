@@ -26,7 +26,7 @@ L.context._session.cookies.set("csrftoken", csrftoken, domain=".instagram.com")
 try:
     L.context.username = USER
     L.save_session_to_file()
-    print(f"\n✓ Success! Session file generated locally for '{USER}'.")
+    print(f"\nSuccess! Session file generated locally for '{USER}'.")
     print("You can now safely run your download_stories.py script.")
 except Exception as e:
     print(f"Failed to write session file: {e}")
